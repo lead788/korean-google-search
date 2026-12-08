@@ -1,6 +1,6 @@
 {
   "name": "korean-google-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "키워드의 구글 검색 결과를 JSON 으로 받는 Node.js 라이브러리 | Get Google search results as JSON by keyword.",
   "keywords": [
     "korean",
